@@ -29,7 +29,7 @@
   "license": "MIT",
   "dependencies": {
     "ipaddr.js": "^2.5.0",
-    "mailauth": "^8.2.1",
+    "mailauth": "^8.2.3",
     "tldts": "^7.5.5"
   },
   "overrides": {
@@ -41,6 +41,6 @@
     "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.66.1",
     "js-yaml": "^5.5.0",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.177.0"
   }
 }
